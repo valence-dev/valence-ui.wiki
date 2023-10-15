@@ -4,7 +4,7 @@ Welcome to the wiki and documentation for Valence UI, the opinionated design lib
 Because Valence has been designed to be usable for developing websites, webapps, and native apps, it has been split into three primary package divisions: Web, App and Native, respectively. Each division differs in features and implementations dramatically, so knowing which one you will use before starting is reasonably important. 
 
 ### Valence App
-[**Get started**](./guides/app-quick-start) | `@valence-ui/app` is currently the only available division, and includes components designed specifically for webapps. 
+[**Get started**](https://github.com/valence-dev/valence-ui/wiki/Quick-start-%7C-Valence-App) | `@valence-ui/app` is currently the only available division, and includes components designed specifically for webapps. 
 
 ### Valence Web (coming soon)
 `@valence-ui/web` will be a division that will provide elements for websites, such as horizontal nav bars, page sections, etc. While it is not strictly incompatible with Valence App, it will contain some elements named the same as it's peer, but implemented very differently (such as the `<Nav>` element).
